@@ -1,0 +1,61 @@
+========================================
+HOW TO RUN - WINDOWS USERS
+========================================
+
+OPTION 1 (Easiest - Double Click):
+------------------------------------
+1. Double-click "run.bat"
+2. Wait for it to install packages and run
+3. Check "output_results" folder for results
+
+
+OPTION 2 (PowerShell - Manual):
+------------------------------------
+1. Open PowerShell in this folder
+2. Run these commands:
+
+   pip install opencv-python numpy matplotlib
+   python cad_part_verifier.py
+
+3. Check "output_results" folder for results
+
+
+WHAT TO EXPECT:
+------------------------------------
+The script will:
+✓ Process samples 0006, 0007, 0008
+✓ Show progress in console
+✓ Create "output_results" folder
+✓ Save visualization PNGs
+✓ Save detailed text reports
+
+
+OUTPUT FILES:
+------------------------------------
+output_results/
+├── 0006_verification.png    (Visual report)
+├── 0006_report.txt          (Detailed analysis)
+├── 0007_verification.png
+├── 0007_report.txt
+├── 0008_verification.png
+└── 0008_report.txt
+
+
+TROUBLESHOOTING:
+------------------------------------
+Q: "python is not recognized"
+A: Install Python from python.org first
+
+Q: "No module named cv2"
+A: Run: pip install opencv-python
+
+Q: Results folder is empty
+A: Check console output for errors
+   Make sure script completed without errors
+
+Q: Report text files are empty
+A: This is fixed in new version
+   Report content also shown in console
+
+
+For detailed docs, see README.md

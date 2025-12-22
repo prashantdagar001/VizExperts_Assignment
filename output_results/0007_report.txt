@@ -1,0 +1,237 @@
+================================================================================
+CAD PART VERIFICATION REPORT - Sample 0007
+================================================================================
+
+OVERALL SUMMARY:
+  Total Parts:          31
+  Parts Present:        5 (16.1%)
+  Correct Position:     0
+  Correct Dimensions:   5
+
+IMAGE ALIGNMENT:
+  Status: ✗ Alignment failed (different viewing angles)
+  Note: Position/dimension verification may be inaccurate
+
+================================================================================
+DETAILED PART ANALYSIS:
+================================================================================
+
+Part: small_washer_2
+  Node ID: 1000060
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: small_washer_1
+  Node ID: 1000058
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_5
+  Node ID: 1000055
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_4
+  Node ID: 1000053
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_3
+  Node ID: 1000051
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_2
+  Node ID: 1000049
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_1
+  Node ID: 1000047
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_nuts_5
+  Node ID: 1000044
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_nuts_4
+  Node ID: 1000042
+  Presence: ✓ PRESENT (confidence: 0.56, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (569.0, 661.0) pixels
+    Distance: 872.2 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=2.55
+    Acceptable: Yes
+
+Part: M10_nuts_3
+  Node ID: 1000040
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_nuts_2
+  Node ID: 1000038
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_nuts_1
+  Node ID: 1000036
+  Presence: ✓ PRESENT (confidence: 0.63, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (278.0, 806.0) pixels
+    Distance: 852.6 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=3.15
+    Acceptable: Yes
+
+Part: M8_nuts_6
+  Node ID: 1000033
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_5
+  Node ID: 1000031
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_4
+  Node ID: 1000029
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_3
+  Node ID: 1000027
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_1
+  Node ID: 1000024
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_bolt_5
+  Node ID: 1000021
+  Presence: ✓ PRESENT (confidence: 0.65, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (280.0, 826.0) pixels
+    Distance: 872.2 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.32
+    Acceptable: Yes
+
+Part: M10_bolt_4
+  Node ID: 1000019
+  Presence: ✓ PRESENT (confidence: 0.62, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (421.0, 701.0) pixels
+    Distance: 817.7 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.49
+    Acceptable: Yes
+
+Part: M10_bolt_3
+  Node ID: 1000017
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_bolt_2
+  Node ID: 1000015
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_bolt_1
+  Node ID: 1000013
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_bolt_6
+  Node ID: 1000010
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_bolt_5
+  Node ID: 1000008
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_bolt_4
+  Node ID: 1000006
+  Presence: ✓ PRESENT (confidence: 0.67, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (572.0, 730.0) pixels
+    Distance: 927.4 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.26
+    Acceptable: Yes
+
+Part: M8_bolt_3
+  Node ID: 1000004
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_bolt_2
+  Node ID: 1000002
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_bolt_1
+  Node ID: 1000000
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: side_cover
+  Node ID: 1000064
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: box
+  Node ID: 1000067
+  Presence: ✗ ABSENT (confidence: 0.11, method: edge_matching)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: slanted_plate
+  Node ID: 1000070
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+================================================================================
+End of Report
+================================================================================
