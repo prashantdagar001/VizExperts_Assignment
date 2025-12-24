@@ -1,0 +1,327 @@
+================================================================================
+CAD PART VERIFICATION REPORT - Sample 0010
+================================================================================
+
+OVERALL SUMMARY:
+  Total Parts:          32
+  Parts Present:        19 (59.4%)
+  Correct Position:     0
+  Correct Dimensions:   19
+
+IMAGE ALIGNMENT:
+  Status: ✗ Alignment failed (different viewing angles)
+  Note: Position/dimension verification may be inaccurate
+
+================================================================================
+DETAILED PART ANALYSIS:
+================================================================================
+
+Part: Side cover 2
+  Node ID: 1000070
+  Presence: ✓ PRESENT (confidence: 0.92, method: template_matching)
+  Position: MISALIGNED
+    Offset: (802.0, 319.0) pixels
+    Distance: 863.1 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=3.87
+    Acceptable: Yes
+
+Part: Side cover-1
+  Node ID: 1000068
+  Presence: ✓ PRESENT (confidence: 0.28, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1095.0, 466.0) pixels
+    Distance: 1190.0 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=2.93
+    Acceptable: Yes
+
+Part: Large_washer-2
+  Node ID: 1000064
+  Presence: ✓ PRESENT (confidence: 0.63, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1394.0, 816.0) pixels
+    Distance: 1615.3 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=3.99
+    Acceptable: Yes
+
+Part: Large_washer-3
+  Node ID: 1000062
+  Presence: ✓ PRESENT (confidence: 0.59, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1386.0, 817.0) pixels
+    Distance: 1608.9 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=3.77
+    Acceptable: Yes
+
+Part: Large_washer-4
+  Node ID: 1000060
+  Presence: ✓ PRESENT (confidence: 0.62, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1385.0, 815.0) pixels
+    Distance: 1607.0 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=3.75
+    Acceptable: Yes
+
+Part: Large_washer-5
+  Node ID: 1000058
+  Presence: ✓ PRESENT (confidence: 0.71, method: template_matching)
+  Position: MISALIGNED
+    Offset: (156.0, -1.0) pixels
+    Distance: 156.0 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=3.36
+    Acceptable: Yes
+
+Part: Large_washer-1
+  Node ID: 1000056
+  Presence: ✓ PRESENT (confidence: 0.58, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1387.0, 814.0) pixels
+    Distance: 1608.2 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=3.62
+    Acceptable: Yes
+
+Part: Small_Washer_2
+  Node ID: 1000053
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Small_Washer_1
+  Node ID: 1000051
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M10_5
+  Node ID: 1000048
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M10_4
+  Node ID: 1000046
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M10_3
+  Node ID: 1000044
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M10_2
+  Node ID: 1000042
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M10_1
+  Node ID: 1000040
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Bolts_M10_5
+  Node ID: 1000037
+  Presence: ✓ PRESENT (confidence: 0.62, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1390.0, 825.0) pixels
+    Distance: 1616.4 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.46
+    Acceptable: Yes
+
+Part: Bolts_M10_4
+  Node ID: 1000035
+  Presence: ✓ PRESENT (confidence: 0.68, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1389.0, 829.0) pixels
+    Distance: 1617.6 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.32
+    Acceptable: Yes
+
+Part: Bolts_M10_3
+  Node ID: 1000033
+  Presence: ✓ PRESENT (confidence: 0.67, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1388.0, 827.0) pixels
+    Distance: 1615.7 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.34
+    Acceptable: Yes
+
+Part: Bolts_M10_2
+  Node ID: 1000031
+  Presence: ✓ PRESENT (confidence: 0.67, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1396.0, 827.0) pixels
+    Distance: 1622.6 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.40
+    Acceptable: Yes
+
+Part: Bolts_M10_1
+  Node ID: 1000029
+  Presence: ✓ PRESENT (confidence: 0.68, method: template_matching)
+  Position: MISALIGNED
+    Offset: (158.0, -3.0) pixels
+    Distance: 158.0 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.56
+    Acceptable: Yes
+
+Part: Nuts_M8_6
+  Node ID: 1000026
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M8_5
+  Node ID: 1000024
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M8_4
+  Node ID: 1000022
+  Presence: ✓ PRESENT (confidence: 0.63, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1398.0, 818.0) pixels
+    Distance: 1619.7 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.89
+    Acceptable: Yes
+
+Part: Nuts_M8_3
+  Node ID: 1000020
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M8_2
+  Node ID: 1000018
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Nuts_M8_1
+  Node ID: 1000016
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Bolts_M8_6
+  Node ID: 1000013
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: Bolts_M8_5
+  Node ID: 1000011
+  Presence: ✓ PRESENT (confidence: 0.62, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (512.0, 362.0) pixels
+    Distance: 627.0 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.51
+    Acceptable: Yes
+
+Part: Bolts_M8_4
+  Node ID: 1000009
+  Presence: ✓ PRESENT (confidence: 0.76, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1144.0, 771.0) pixels
+    Distance: 1379.6 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.54
+    Acceptable: Yes
+
+Part: Bolts_M8_3
+  Node ID: 1000007
+  Presence: ✓ PRESENT (confidence: 0.82, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1144.0, 773.0) pixels
+    Distance: 1380.7 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.57
+    Acceptable: Yes
+
+Part: Bolts_M8_2
+  Node ID: 1000005
+  Presence: ✓ PRESENT (confidence: 0.66, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1143.0, 770.0) pixels
+    Distance: 1378.2 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.46
+    Acceptable: Yes
+
+Part: Bolts_M8_1
+  Node ID: 1000003
+  Presence: ✓ PRESENT (confidence: 0.63, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1145.0, 770.0) pixels
+    Distance: 1379.8 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.58
+    Acceptable: Yes
+
+Part: Box
+  Node ID: 1000000
+  Presence: ✓ PRESENT (confidence: 1.00, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (-10.0, -10.0) pixels
+    Distance: 14.1 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.00
+    Acceptable: Yes
+
+================================================================================
+End of Report
+================================================================================

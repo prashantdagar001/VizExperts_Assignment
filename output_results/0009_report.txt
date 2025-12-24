@@ -1,0 +1,285 @@
+================================================================================
+CAD PART VERIFICATION REPORT - Sample 0009
+================================================================================
+
+OVERALL SUMMARY:
+  Total Parts:          32
+  Parts Present:        12 (37.5%)
+  Correct Position:     0
+  Correct Dimensions:   12
+
+IMAGE ALIGNMENT:
+  Status: ✗ Alignment failed (different viewing angles)
+  Note: Position/dimension verification may be inaccurate
+
+================================================================================
+DETAILED PART ANALYSIS:
+================================================================================
+
+Part: side_cover
+  Node ID: 1000040
+  Presence: ✓ PRESENT (confidence: 0.22, method: edge_matching)
+  Position: MISALIGNED
+    Offset: (829.0, 334.0) pixels
+    Distance: 893.8 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.10
+    Acceptable: Yes
+
+Part: Box
+  Node ID: 1000038
+  Presence: ✗ ABSENT (confidence: 0.08, method: edge_matching)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: slanted_plate
+  Node ID: 1000036
+  Presence: ✓ PRESENT (confidence: 0.97, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (1439.0, 1125.0) pixels
+    Distance: 1826.6 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.75
+    Acceptable: Yes
+
+Part: small_washer_2
+  Node ID: 1000033
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: small_washer_1
+  Node ID: 1000032
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_5
+  Node ID: 1000030
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_4
+  Node ID: 1000029
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_3
+  Node ID: 1000028
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_2
+  Node ID: 1000027
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: large_washer_1
+  Node ID: 1000026
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_nuts_5
+  Node ID: 1000024
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_nuts_4
+  Node ID: 1000023
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_nuts_3
+  Node ID: 1000022
+  Presence: ✓ PRESENT (confidence: 0.80, method: template_matching)
+  Position: MISALIGNED
+    Offset: (481.0, 139.0) pixels
+    Distance: 500.7 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.31
+    Acceptable: Yes
+
+Part: M10_nuts_2
+  Node ID: 1000021
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M10_nuts_1
+  Node ID: 1000020
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_3
+  Node ID: 1000018
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_6
+  Node ID: 1000017
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_5
+  Node ID: 1000016
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_4
+  Node ID: 1000015
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: M8_nuts_1
+  Node ID: 1000014
+  Presence: ✓ PRESENT (confidence: 0.48, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (388.0, 692.0) pixels
+    Distance: 793.4 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=2.53
+    Acceptable: Yes
+
+Part: M8_nuts_2
+  Node ID: 1000013
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.019
+  Node ID: 1000011
+  Presence: ✓ PRESENT (confidence: 0.69, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (465.0, 893.0) pixels
+    Distance: 1006.8 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.94
+    Acceptable: Yes
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.020
+  Node ID: 1000010
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.021
+  Node ID: 1000009
+  Presence: ✓ PRESENT (confidence: 0.62, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (1011.0, 710.0) pixels
+    Distance: 1235.4 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.94
+    Acceptable: Yes
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.017
+  Node ID: 1000008
+  Presence: ✓ PRESENT (confidence: 0.50, method: template_matching)
+  Position: MISALIGNED
+    Offset: (23.0, 163.0) pixels
+    Distance: 164.6 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.16
+    Acceptable: Yes
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.018
+  Node ID: 1000007
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.003
+  Node ID: 1000005
+  Presence: ✓ PRESENT (confidence: 0.57, method: strict_matching)
+  Position: MISALIGNED
+    Offset: (705.0, 913.0) pixels
+    Distance: 1153.5 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.42
+    Acceptable: Yes
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.004
+  Node ID: 1000004
+  Presence: ✗ ABSENT (confidence: 0.00, method: no_info)
+  Position: MISSING
+  Dimensions: NOT_APPLICABLE
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.001
+  Node ID: 1000003
+  Presence: ✓ PRESENT (confidence: 0.56, method: template_matching)
+  Position: MISALIGNED
+    Offset: (384.0, 694.0) pixels
+    Distance: 793.2 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.33
+    Acceptable: Yes
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.002
+  Node ID: 1000002
+  Presence: ✓ PRESENT (confidence: 0.52, method: template_matching)
+  Position: MISALIGNED
+    Offset: (21.0, 1336.0) pixels
+    Distance: 1336.2 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.29
+    Acceptable: Yes
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.027
+  Node ID: 1000001
+  Presence: ✓ PRESENT (confidence: 0.62, method: template_matching)
+  Position: MISALIGNED
+    Offset: (1218.0, -1.0) pixels
+    Distance: 1218.0 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.35
+    Acceptable: Yes
+
+Part: hex nut style 1 gradeab_iso-7_BRep_1.028
+  Node ID: 1000000
+  Presence: ✓ PRESENT (confidence: 0.80, method: template_matching)
+  Position: MISALIGNED
+    Offset: (477.0, 75.0) pixels
+    Distance: 482.9 pixels
+    IoU: 0.00
+    Acceptable: No
+  Dimensions: CORRECT_SIZE
+    Size ratios: W=1.00, H=1.00, A=1.32
+    Acceptable: Yes
+
+================================================================================
+End of Report
+================================================================================
